@@ -2,6 +2,8 @@
 
 > **Gemini 3.6 Flash**（TryAllAPI 模型 ID：`gemini-3.6-flash`）Gemini 3.6 Flash 一直提供最先进的模型智能。经过优化，以更快的速度和更低的成本处理现实世界的任务，专为代理时代而构建，擅长代码生成、代理执行和空间推理。该模型在涉及复杂编码周期和迭代的快速代理循环中表现尤为出色。价格接口标签为「对话、工具、识图」。本文记录如何通过聚合站 **[TryAllAPI](https://tryallapi.com/)**，从模型广场 / 价格页选型、读基价与分组倍率，到 `POST /v1/chat/completions` 的完整接入流程。价格与分组倍率取数 **2026-11-04（北京）**，**以页面实时为准**；示例仅为请求形态说明，未跑通真实长任务计费。
 
+> 📊 **实测汇总**：TryAllAPI 全部 278 个在架模型的实时价格、分组倍率与模型广场实操截图核验见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 **Keywords:** Gemini 3.6 Flash · gemini-3.6-flash · TryAllAPI · OpenAI 兼容 · `/v1/chat/completions` · Google
 
 ---
@@ -205,6 +207,7 @@ TryAllAPI 上是 **`gemini-3.6-flash`**。请求体 `"model"` 填该字符串。
 | --- | --- |
 | TryAllAPI 首页 | [https://tryallapi.com/](https://tryallapi.com/) |
 | 注册试用（aff） | [https://tryallapi.com/register?aff=5A6A](https://tryallapi.com/register?aff=5A6A) |
+| 全模型实测汇总 | [xianyu110.github.io/tryallapi-hub](https://xianyu110.github.io/tryallapi-hub/) |
 | 价格页 | [tryallapi.com/pricing](https://tryallapi.com/pricing) |
 
 价格取数 2026-11-04（北京），以页面实时为准。
